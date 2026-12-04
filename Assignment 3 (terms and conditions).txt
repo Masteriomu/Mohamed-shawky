@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms and Conditions</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+    <main class="container message">
+        <h1>Terms and Conditions</h1>
+        <p>Please enter correct information in the registration form.</p>
+        <p>Your information should be your own and should be used responsibly.</p>
+        <p>By submitting the form, you confirm that the information you entered is correct.</p>
+        <a href="index.html">Back to registration</a>
+    </main>
+</body>
+</html>

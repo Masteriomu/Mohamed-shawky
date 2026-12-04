@@ -1,0 +1,58 @@
+// Assignment 2      task 1(index)
+/*   name:  Mohamed Mahmoud Mohamed shawky 
+section 3   */
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My index</title>
+    <link rel="icon" href="favicon.ico">
+</head>
+
+<body>
+
+    <h1 style="text-align:center; color:red; font-family:Arial;">
+        <i>This my First website</i>
+    </h1>
+
+    <center>
+        <b><font size="5">
+            this text is bold with size 5 The standard Lorem Ipsum passage
+        </font></b>
+
+        <br>
+
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+    </center>
+
+    <br><br>
+    <hr>
+
+    <h2><u>TASKS</u></h2>
+
+    <ul type="square">
+        <li><b>first task</b></li>
+
+        <li style="color:red;">
+            <b>second task</b>
+
+            <ol type="i" style="color:blue;">
+                <li>nested item
+                    <ul type="square" style="color:green;">
+                        <li>nested item</li>
+                        <li>nested item</li>
+                    </ul>
+                </li>
+                <li>nested item</li>
+            </ol>
+        </li>
+
+        <li>
+            <b><u>third task</u></b>
+            ==>> <a href="page2.html#end">click here</a>
+        </li>
+    </ul>
+
+</body>
+</html>

@@ -1,0 +1,34 @@
+// Assignment 2      task 3(google img)
+/*   name:  Mohamed Mahmoud Mohamed shawky 
+section 3   */
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Page 2</title>
+    <link rel="icon" href="favicon.ico">
+</head>
+
+<body>
+
+    <p id="start">start</p>
+
+    <a href="https://www.google.com" target="_blank">
+        search using Google
+    </a>
+
+    <br><br>
+
+    <a href="https://www.google.com">
+        <img src="my-image.jpg" width="200" height="150">
+    </a>
+
+    <br><br><br><br><br><br><br><br><br><br>
+
+    <p id="end">end</p>
+
+</body>
+</html>
